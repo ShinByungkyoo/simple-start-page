@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 STARTPAGE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark" data-bg="default">
+  <!-- Analog Risograph / Film Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Editorial Metadata Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="editorial-meta" aria-hidden="true">
+        <span class="meta-col">
+          <strong>PERSONAL</strong>
+          <span>STARTPAGE</span>
+        </span>
+        <span class="meta-col meta-col-hide-sm">
+          <strong>GRAPHIC INDEX</strong>
+          <span>DASHBOARD</span>
+        </span>
+      </div>
+      <button id="settingsBtn" class="icon-btn" type="button" aria-label="설정 열기" title="설정">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="topbar-right">
+      <span id="yearStamp" class="year-stamp">2026</span>
+      <button id="chatToggleBtn" class="pill-btn pill-btn-accent" type="button" aria-expanded="true" aria-controls="chatPanel">
+        <span>AI CHAT</span>
+      </button>
+      <button id="todoToggleBtn" class="pill-btn" type="button" aria-expanded="false" aria-controls="todoDrawer">
+        <span>TO-DO</span>
+        <span id="todoBadge" class="badge" hidden>0</span>
+      </button>
+      <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="테마 반전" title="테마 반전">
+        <svg id="sunIcon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg id="moonIcon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Whimsical House Silhouette Stage (Clock + Greeting) -->
+    <section class="hero-stage" aria-label="현재 시각 및 인사말">
+      <svg class="house-silhouette" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <!-- Main crooked storybook house silhouette with chimney & drainpipe -->
+        <path class="house-fill" d="
+          M 72 336
+          L 96 158
+          L 46 152
+          L 132 76
+          L 118 44
+          L 146 38
+          L 158 62
+          L 468 18
+          L 648 76
+          L 658 34
+          L 718 40
+          L 710 88
+          L 744 68
+          L 772 88
+          L 754 114
+          L 864 168
+          L 814 176
+          L 838 336
+          Z
+        " />
+        <!-- Curved drainpipe on right -->
+        <path class="house-fill" d="M 818 184 L 844 252 Q 852 274 832 282 L 814 286 L 810 268 L 826 264 Q 832 260 828 248 L 806 188 Z" />
+        <!-- Small arched 4-pane window cutout on left -->
+        <path class="house-cutout" d="M 118 274 L 118 228 A 22 22 0 0 1 162 228 L 162 274 Z" />
+        <rect class="house-fill" x="137" y="204" width="6" height="72" />
+        <rect class="house-fill" x="116" y="242" width="48" height="6" />
+        <!-- Tiny arched door cutout on right bottom -->
+        <path class="house-cutout" d="M 744 336 L 744 278 A 24 24 0 0 1 792 278 L 792 336 Z" />
+        <circle class="house-fill" cx="780" cy="306" r="3.5" />
+      </svg>
+
+      <div class="hero-content">
+        <p id="dateText" class="date-text"></p>
+        <div class="clock-wrap">
+          <time id="clockTime" class="clock-time" datetime="">00:00</time>
+          <span id="clockSeconds" class="clock-seconds">00</span>
+        </div>
+        <p id="greetingText" class="greeting-text"></p>
+        <div id="weatherWidget" class="weather-widget" aria-live="polite" aria-label="실시간 날씨 정보">
+          <img id="weatherIcon" class="weather-icon" alt="" width="30" height="30" hidden />
+          <span id="weatherTemp" class="weather-temp" hidden></span>
+          <span id="weatherMeta" class="weather-meta">날씨 불러오는 중...</span>
+          <button id="weatherRefreshBtn" class="weather-refresh-btn" type="button" aria-label="날씨 새로고침" title="날씨 새로고침">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unified Search -->
+    <section class="search-section" aria-label="통합 검색">
+      <form id="searchForm" class="search-bar" role="search">
+        <label for="engineSelect" class="sr-only">검색 엔진 선택</label>
+        <select id="engineSelect" class="engine-select" aria-label="검색 엔진">
+          <option value="google">GOOGLE</option>
+          <option value="naver">NAVER</option>
+          <option value="youtube">YOUTUBE</option>
+          <option value="github">GITHUB</option>
+        </select>
+        <span class="search-divider" aria-hidden="true"></span>
+        <label for="searchInput" class="sr-only">검색어 입력</label>
+        <input
+          id="searchInput"
+          class="search-input"
+          type="search"
+          placeholder="검색어를 입력하세요... (단축키 /)"
+          autocomplete="off"
+        />
+        <button class="search-submit" type="submit" aria-label="검색">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <!-- Bookmarks Grid (Paper-cut House Cards) -->
+    <section class="bookmarks-section" aria-label="자주 가는 사이트">
+      <div class="section-header">
+        <span class="section-label">CONTENTS</span>
+        <span class="section-sub">QUICK SHORTCUTS</span>
+      </div>
+      <div id="bookmarksGrid" class="bookmarks-grid"></div>
+    </section>
+  </main>
+
+  <!-- Right-side AI Chatbot Panel (OpenRouter Free Model) -->
+  <aside id="chatPanel" class="chat-panel" aria-label="AI 챗봇">
+    <div class="chat-header">
+      <div>
+        <span class="modal-kicker">OPENROUTER · FREE</span>
+        <div class="chat-title-row">
+          <h2>AI CHAT</h2>
+          <span id="chatModelBadge" class="chat-model-badge" title="현재 무료 모델">ERNIE-5.5</span>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button id="chatClearBtn" class="icon-btn" type="button" aria-label="대화 초기화" title="대화 초기화">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="3 6 5 6 21 6"></polyline>
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+            <path d="M10 11v6"></path>
+            <path d="M14 11v6"></path>
+          </svg>
+        </button>
+        <button id="chatCloseBtn" class="icon-btn" type="button" aria-label="챗봇 접기" title="챗봇 접기">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="chatMessages" class="chat-messages" role="log" aria-live="polite"></div>
+
+    <div id="chatQuickPrompts" class="chat-quick-prompts">
+      <button type="button" class="chat-chip" data-prompt="오늘 할 일을 효율적으로 정리하는 팁 3가지만 알려줘">할 일 정리 팁</button>
+      <button type="button" class="chat-chip" data-prompt="오늘 점심 메뉴 3가지만 간단히 추천해줘">점심 메뉴 추천</button>
+      <button type="button" class="chat-chip" data-prompt="실무에서 자주 쓰는 짧은 영어 표현 3개 알려줘">영어 표현</button>
+    </div>
+
+    <form id="chatForm" class="chat-form">
+      <label for="chatInput" class="sr-only">AI에게 메시지 입력</label>
+      <textarea
+        id="chatInput"
+        class="chat-input"
+        rows="1"
+        maxlength="2000"
+        placeholder="무엇이든 물어보세요... (Enter 전송)"
+      ></textarea>
+      <button id="chatSendBtn" class="chat-send-btn" type="submit" aria-label="전송">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </form>
+  </aside>
+
+  <!-- To-do Slide-over Drawer -->
+  <aside id="todoDrawer" class="drawer" aria-label="오늘의 할 일" hidden>
+    <div class="drawer-header">
+      <div>
+        <span class="modal-kicker">OVERVIEW</span>
+        <h2>TODAY'S TO-DO</h2>
+      </div>
+      <button id="todoCloseBtn" class="icon-btn" type="button" aria-label="할 일 패널 닫기">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <form id="todoForm" class="todo-form">
+      <label for="todoInput" class="sr-only">할 일 입력</label>
+      <input id="todoInput" class="text-input" type="text" placeholder="할 일을 입력하고 Enter..." maxlength="120" autocomplete="off" />
+      <button class="primary-btn" type="submit">ADD</button>
+    </form>
+    <ul id="todoList" class="todo-list"></ul>
+    <p id="todoEmpty" class="empty-hint" hidden>등록된 할 일이 없습니다.</p>
+  </aside>
+
+  <!-- Modal Backdrop -->
+  <div id="modalBackdrop" class="backdrop" hidden></div>
+
+  <!-- Bookmark Modal -->
+  <div id="bookmarkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bookmarkModalTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <span class="modal-kicker">SHORTCUT</span>
+        <h2 id="bookmarkModalTitle">바로가기 추가</h2>
+      </div>
+      <button class="icon-btn modal-close" type="button" data-close-modal="bookmarkModal" aria-label="닫기">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <form id="bookmarkForm" class="modal-body">
+      <input type="hidden" id="bookmarkId" />
+      <div class="field">
+        <label for="bookmarkTitle">SITE NAME</label>
+        <input id="bookmarkTitle" class="text-input" type="text" placeholder="예: GitHub" maxlength="40" required />
+      </div>
+      <div class="field">
+        <label for="bookmarkUrl">URL</label>
+        <input id="bookmarkUrl" class="text-input" type="text" placeholder="예: github.com 또는 https://github.com" required />
+      </div>
+      <p id="bookmarkError" class="form-error" hidden></p>
+      <div class="modal-actions">
+        <button id="deleteBookmarkBtn" class="danger-btn" type="button" hidden>DELETE</button>
+        <div class="modal-actions-right">
+          <button class="secondary-btn" type="button" data-close-modal="bookmarkModal">CANCEL</button>
+          <button class="primary-btn" type="submit">SAVE</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <span class="modal-kicker">PREFERENCES</span>
+        <h2 id="settingsModalTitle">SETTINGS</h2>
+      </div>
+      <button class="icon-btn modal-close" type="button" data-close-modal="settingsModal" aria-label="닫기">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label for="userNameInput">USER NAME (인사말 표시용)</label>
+        <input id="userNameInput" class="text-input" type="text" placeholder="예: Tania" maxlength="20" />
+      </div>
+
+      <div class="field">
+        <label for="weatherCityInput">WEATHER CITY (비워두면 현재 위치 / 서울)</label>
+        <input id="weatherCityInput" class="text-input" type="text" placeholder="예: Seoul, Busan, Tokyo" maxlength="60" />
+      </div>
+
+      <div class="field">
+        <label>BACKGROUND STYLE</label>
+        <div id="bgPresets" class="bg-presets" role="radiogroup" aria-label="배경 프리셋">
+          <button type="button" class="bg-swatch" data-bg-value="default" title="기본 커버">커버</button>
+          <button type="button" class="bg-swatch" data-bg-value="gradient" title="시안-차콜 그라데이션">그라데이션</button>
+          <button type="button" class="bg-swatch" data-bg-value="cyan" title="시안 스카이">시안</button>
+          <button type="button" class="bg-swatch" data-bg-value="mono" title="차콜 미니멀">차콜</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>DATA BACKUP (JSON)</label>
+        <div class="backup-actions">
+          <button id="exportBtn" class="secondary-btn" type="button">EXPORT</button>
+          <button id="importBtn" class="secondary-btn" type="button">IMPORT</button>
+          <input id="importFileInput" type="file" accept="application/json,.json" hidden />
+        </div>
+        <p id="settingsStatus" class="status-hint" hidden></p>
+      </div>
+
+      <div class="modal-actions">
+        <div class="modal-actions-right">
+          <button class="primary-btn" type="button" data-close-modal="settingsModal">DONE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

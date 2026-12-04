@@ -1,0 +1,9 @@
+{
+  "name": "simple-start-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal start page with secure local OpenWeather API proxy",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
